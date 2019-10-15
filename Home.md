@@ -1,7 +1,7 @@
 # Project Charter
 ## Appartamento da ristrutturare: appartamento in via Genova, 32 a Torino
 Piantina appartamento:
-![Piantina](https://github.com/Fabio-Bufalo-Peano-5C/GPOrestaurazioneAppartamento/blob/master/PIANTINA-CASA-VIA-MARTIRI-DELLA-RESISTENZA-SPILLANTINI-PAOLO%20(1).jpg)
+![Piantina](PIANTINA-CASA-VIA-MARTIRI-DELLA-RESISTENZA-SPILLANTINI-PAOLO (1).jpg)
 1. "Breve descrizione dell'idea che ha generato il progetto":
    Appartamento ricevuto come eredità da uno zio ricco. Vorrei ristrutturare l'appartamento per renderlo più confortevole 
    e moderno (dato che è un appartamento degli anni '70).

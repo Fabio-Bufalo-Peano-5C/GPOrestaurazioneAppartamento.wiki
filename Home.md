@@ -1,8 +1,10 @@
 # Project Charter
 ## Appartamento da ristrutturare: appartamento in via Genova, 32 a Torino
+Piantina appartamento:
+![Piantina](https://www.google.com/url?sa=i&source=images&cd=&cad=rja&uact=8&ved=2ahUKEwiI7u-S1Z3lAhUPaVAKHXToAM8QjRx6BAgBEAQ&url=https%3A%2F%2Fwww.immobiliarecaraffini.com%2Fimmobili%2Fappartamento-vendita-sansepolcro-110-mq%2F&psig=AOvVaw17MNFHKaADWLt4C1wKGzQw&ust=1571208249969225)
 1. "Breve descrizione dell'idea che ha generato il progetto":
-   Appartamento ricevuto come eredità da uno zio ricco. Vorrei ristrutturare l'appartamento per renderlo più confortevole e 
-   moderno (dato che è un appartamento degli anni '70).
+   Appartamento ricevuto come eredità da uno zio ricco. Vorrei ristrutturare l'appartamento per renderlo più confortevole 
+   e moderno (dato che è un appartamento degli anni '70).
 2. "Benefici attesi dalla sua realizzazione":
    Ho deciso di svolgere questa ristrutturazione grazie ad un aumento dello stipendio datomi dall'azienda per cui lavoro e     
    perchè per me sarebbe più comodo vivere in questo appartamento dato che è più vicino al mio posto di lavoro.

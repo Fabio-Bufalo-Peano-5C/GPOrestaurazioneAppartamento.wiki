@@ -24,5 +24,20 @@ Piantina appartamento:
    - Vicini di casa e responsabile condominio
    - Arredatore
 5. "Ambito del progetto":
-   
+   - Planimetra appartamento (Immagine a inizio pagina)
+   - Massimo 70000 euro
+   - Scelta di architetto e azienda edile
+   - Tempo di fine lavori massimo entro il 28 febbraio 2020
+   - Scelta mobilia
+   - Risorse umane descritte al punto 4
+6. "Analisi dei rischi":
+   - Permessi negati da parte del Comune di Torino
+   - Permessi negati da parte del condominio
+   - Mancanza di fondi causa spese impreviste
+   - Incidenti sul lavoro
+   - Cambio idee cliente
+   - Problemi con azienda edile e/o architetto
+   - Ritardo nei tempi di fine lavori
+
+
       

@@ -51,7 +51,7 @@ Piantina appartamento:
    - Cambio idee cliente;
    - Problemi con azienda edile e/o architetto;
    - Ritardo nei tempi di fine lavori;
-7. "GAANT":
+7. "GANTT":
    ![Planning Roadmap](https://user-images.githubusercontent.com/29914554/67747667-8d231300-fa29-11e9-8958-d4e35112247a.png)
 8. "Piano dei costi":
    - circa 15000 euro per mobilia;

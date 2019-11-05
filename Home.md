@@ -16,7 +16,8 @@ Piantina appartamento:
    - Impianto domotico con luci e tapparelle collegate a Google Home;
    - Realizzato in 5 mesi massimo;
 3. "Obiettivi del progetto":
-   Voglio unire sala da pranzo e cucina in un unica stanza grande con in mezzo un isola per cucinare o mangiare in comodità.
+   - Voglio unire sala da pranzo e cucina in un unica stanza grande con in mezzo un isola per cucinare o mangiare in 
+     comodità.
    - Voglio cambiare tutti i mobili dato che sono rovinati e mettere della mobilia più moderna e più colorata;
    - Voglio rifare l'impianto elettrico per aggiungere prese elettriche e voglio modificare la disposizione della mobilia 
      in bagno (spostando anche doccia e lavandino);

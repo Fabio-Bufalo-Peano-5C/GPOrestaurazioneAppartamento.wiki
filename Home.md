@@ -57,3 +57,9 @@ Piantina appartamento:
    - circa 20000 euro per azienda edile (lavori su muri, pareti, pavimenti, ecc...);
    - circa 5000 euro per impianti (elettrico, gas, ecc...);
    - circa 1500 euro per impianto domotico;
+9. "Milestones":
+   - Controllo planimetria (3 novembre 2019);
+   - Controllo permessi e progetto (13 novembre 2019);
+   - Controllo inizio lavori (26 novembre 2019);
+   - Controllo andamento lavori (15 dicembre 2019);
+   - Controllo fine lavori (5 gennaio 2020);

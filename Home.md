@@ -14,37 +14,42 @@ Piantina appartamento:
    - 2 bagni con spazi ampi;
    - 1 cabina armadio;
    - Impianto domotico con luci e tapparelle collegate a Google Home;
-   - Realizzato in 12 mesi massimo;
+   - Realizzato in 5 mesi massimo;
 3. "Obiettivi del progetto":
    Voglio unire sala da pranzo e cucina in un unica stanza grande con in mezzo un isola per cucinare o mangiare in comodità.
-   - Voglio cambiare tutti i mobili dato che sono rovinati e mettere della mobilia più moderna e più colorata.
+   - Voglio cambiare tutti i mobili dato che sono rovinati e mettere della mobilia più moderna e più colorata;
    - Voglio rifare l'impianto elettrico per aggiungere prese elettriche e voglio modificare la disposizione della mobilia 
-     in bagno (spostando anche doccia e lavandino).
-   - Voglio un ingresso più comodo e invitante.
-   - Tutta la ristrutturazione deve finire entro il 28 febbraio 2020 perchè il giorno 2 marzo avverrà il trasloco.
-   - Voglio spendere meno di 70000 euro per la ristrutturazione completa.
+     in bagno (spostando anche doccia e lavandino);
+   - Voglio un ingresso più comodo e invitante;
+   - Tutta la ristrutturazione deve finire entro il 28 febbraio 2020 perché il giorno 2 marzo avverrà il trasloco;
+   - Voglio spendere meno di 70000 euro per la ristrutturazione completa;
 4. "Attori Principali e loro ruolo":
-   - Cliente (Me stesso e famiglia)
-   - Architetto
-   - Impresa edile
-   - Comune di Torino
-   - Vicini di casa e responsabile condominio
-   - Arredatore
+   - Cliente (Me stesso e famiglia);
+   - Architetto;
+   - Impresa edile;
+   - Comune di Torino;
+   - Vicini di casa e responsabile condominio;
+   - Arredatore;
 5. "Ambito del progetto":
-   - Planimetra appartamento (Immagine a inizio pagina)
-   - Massimo 70000 euro
-   - Scelta di architetto e azienda edile
+   - Planimetria appartamento (Immagine a inizio pagina);
+   - Massimo 70000 euro;
+   - Scelta di architetto e azienda edile:
+     - Ricerca architetto e azienda su internet, social, ecc...;
+     - Colloqui per scegliere l'architetto e l'azienda migliori;
+     - Discussione con architetto sui lavori da fare;
    - Tempo di fine lavori massimo entro il 28 febbraio 2020
-   - Scelta mobilia
-   - Risorse umane descritte al punto 4
+   - Scelta mobilia:
+     - Visione diversi tipi di mobilia;
+     - Scelta della mobilia più adatta a me;
+   - Risorse umane descritte al punto 4;
 6. "Analisi dei rischi":
-   - Permessi negati da parte del Comune di Torino
-   - Permessi negati da parte del condominio
-   - Mancanza di fondi causa spese impreviste
-   - Incidenti sul lavoro
-   - Cambio idee cliente
-   - Problemi con azienda edile e/o architetto
-   - Ritardo nei tempi di fine lavori
+   - Permessi negati da parte del Comune di Torino;
+   - Permessi negati da parte del condominio;
+   - Mancanza di fondi causa spese impreviste;
+   - Incidenti sul lavoro;
+   - Cambio idee cliente;
+   - Problemi con azienda edile e/o architetto;
+   - Ritardo nei tempi di fine lavori;
 7. "GAANT":
    ![Planning Roadmap](https://user-images.githubusercontent.com/29914554/67747667-8d231300-fa29-11e9-8958-d4e35112247a.png)
 8. "Piano dei costi":

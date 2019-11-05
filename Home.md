@@ -8,13 +8,13 @@ Piantina appartamento:
 2. "Benefici attesi dalla sua realizzazione":
    Ho deciso di svolgere questa ristrutturazione grazie ad un aumento dello stipendio datomi dall'azienda per cui lavoro e     
    perchè per me sarebbe più comodo vivere in questo appartamento dato che è più vicino al mio posto di lavoro.
-*    Una cucina e un soggiorno con un isola per mangiare tra le due stanze;
-*    2 camere da letto;
-*    Camera per gli ospiti;
-*    2 bagni con spazi ampi;
-*    1 cabina armadio;
-*    Impianto domotico;
-*    Realizzato in 12 mesi massimo;
+   - Una cucina e un soggiorno con un isola per mangiare tra le due stanze;
+   - 2 camere da letto;
+   - Camera per gli ospiti;
+   - 2 bagni con spazi ampi;
+   - 1 cabina armadio;
+   - Impianto domotico con luci e tapparelle collegate a Google Home;
+   - Realizzato in 12 mesi massimo;
 3. "Obiettivi del progetto":
    Voglio unire sala da pranzo e cucina in un unica stanza grande con in mezzo un isola per cucinare o mangiare in comodità.
    - Voglio cambiare tutti i mobili dato che sono rovinati e mettere della mobilia più moderna e più colorata.
@@ -47,5 +47,8 @@ Piantina appartamento:
    - Ritardo nei tempi di fine lavori
 7. "GAANT":
    ![Planning Roadmap](https://user-images.githubusercontent.com/29914554/67747667-8d231300-fa29-11e9-8958-d4e35112247a.png)
- 
-      
+8. "Piano dei costi":
+   - circa 15000 euro per mobilia;
+   - circa 20000 euro per azienda edile (lavori su muri, pareti, pavimenti, ecc...);
+   - circa 5000 euro per impianti (elettrico, gas, ecc...);
+   - circa 1500 euro per impianto domotico;
